@@ -1,0 +1,28 @@
+{
+    "name": "ossomaster/centinela",
+    "description": "Reporta los errores de una aplicación Laravel a Centinela.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "errores", "monitoreo"],
+    "require": {
+        "php": ">=7.1",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "illuminate/support": "^5.8|^6.0|^7.0|^8.0|^9.0|^10.0|^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ossomaster\\Centinela\\": "src/"
+        },
+        "files": [
+            "src/memoria.php"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ossomaster\\Centinela\\CentinelaServiceProvider"
+            ]
+        }
+    }
+}
